@@ -113,6 +113,7 @@
   - [聚焦](#%E8%81%9A%E7%84%A6)
   - [系统完整性保护](#%E7%B3%BB%E7%BB%9F%E5%AE%8C%E6%95%B4%E6%80%A7%E4%BF%9D%E6%8A%A4)
   - [时间和日期](#%E6%97%B6%E9%97%B4%E5%92%8C%E6%97%A5%E6%9C%9F)
+  - [虚拟化](#%E8%99%9A%E6%8B%9F%E5%8C%96)
 - [终端](#%E7%BB%88%E7%AB%AF-1)
   - [替代终端](#%E6%9B%BF%E4%BB%A3%E7%BB%88%E7%AB%AF)
   - [Shells](#shells)
@@ -2231,6 +2232,10 @@ sudo systemsetup setusingnetworktime on
 sudo systemsetup setusingnetworktime off
 ```
 
+
+### 虚拟化
+
+- [Gold VM Manager](https://goldvmmanager.com) - 免费开源的 macOS 虚拟机管理器，通过 Tart 在 Apple Silicon 上运行隔离的 Debian/macOS 虚拟机，让 AI 编程智能体（Claude Code、Codex、Cursor）常驻工作。
 ## 终端
 
 #### 终端响铃
